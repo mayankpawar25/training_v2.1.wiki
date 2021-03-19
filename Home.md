@@ -16,6 +16,6 @@ your existing Microsoft 365 subscription.
     * [Troubleshooting](Troubleshooting)
     * [Continuous Deployment](Continuous-deployment)
 * [Extending Training App Template](Taking-it-further)
-* [Architecture](#architecture)
-* [Costing](#costing)
+* [Architecture](Solution-overview)
+* [Costing](Costing)
 * [FAQs](Frequently-asked-questions)
